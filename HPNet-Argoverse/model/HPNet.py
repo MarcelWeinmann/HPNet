@@ -259,8 +259,8 @@ class HPNet(pl.LightningModule):
     def add_model_specific_args(parent_parser):
         parser = parent_parser.add_argument_group('HPNet')
         parser.add_argument('--hidden_dim', type=int, default=128)
-        parser.add_argument('--num_historical_steps', type=int, default=20)
-        parser.add_argument('--num_future_steps', type=int, default=30)
+        parser.add_argument('--num_historical_steps', type=int, default=10)
+        parser.add_argument('--num_future_steps', type=int, default=40)
         parser.add_argument('--pos_duration', type=int, default=20)
         parser.add_argument('--pred_duration', type=int, default=20)
         parser.add_argument('--a2a_radius', type=float, default=50)
